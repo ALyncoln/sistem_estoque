@@ -1,0 +1,69 @@
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e2e8f0; /* Cinza mais escuro, mantendo vibe de estoque */
+}
+
+.container {
+    text-align: center;
+    padding: 2.5rem;
+    background-color: #ffffff; /* Fundo branco */
+    border-radius: 1rem; /* 16px, borda suave */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Sombra profunda */
+    min-width: 300px;
+    max-width: 550px;
+    border: 1px solid #e0e0e0; /* Borda sutil */
+}
+
+h1 {
+    font-size: 2.5rem; /* 40px, grandão */
+    font-weight: 700; /* Pesado */
+    margin-bottom: 2.5rem; /* 40px, mais espaço */
+    background: linear-gradient(to right, #1e3a8a, #60a5fa); /* Gradiente azul */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent; /* Texto com gradiente */
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2); /* Sombra pra profundidade */
+}
+
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem; /* 24px, espaço entre botões */
+    align-items: center; /* Centraliza os botões horizontalmente */
+}
+
+.botao {
+    padding: 1rem 2.5rem; /* Aumenta padding horizontal pra caber "Movimentações" */
+    background-color: #1e3a8a; /* Azul escuro */
+    color: white;
+    font-size: 1.125rem; /* 18px */
+    font-weight: 500;
+    border: none;
+    border-radius: 1.5rem; /* 24px, super arredondado */
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+    text-decoration: none; /* Remove sublinhado do texto */
+    display: block; /* Pra link funcionar como botão */
+    width: 100%; /* Uniforme e centralizado */
+    max-width: 350px; /* Maior pra caber texto longo */
+    text-align: center;
+    white-space: nowrap; /* Impede quebra de texto */
+}
+
+.botao:hover {
+    background-color: #2b4b9b; /* Azul mais claro */
+    transform: translateY(-4px); /* Sobe mais no hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Sombra maior no hover */
+}
+
+.botao:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,2 @@
+# sistem_estoque
+An inventory management system developed with PHP and MySQL, designed to simplify product registration, stock control, and movement tracking. The system allows users to add, edit, and remove products, monitor stock levels, and generate detailed reports of entries and exits. With a simple and intuitive interface, it is ideal for small and medium-sized businesses that need an efficient solution to manage their inventory.
